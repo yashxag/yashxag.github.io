@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-25",
+  "updatedAt": "2026-11-30",
   "jobs": [
     {
       "id": "JOB-001",
@@ -2570,6 +2570,29 @@
       "lastChecked": "2026-11-25 IST",
       "verification": "Exact official requisition displays Apply now on 2026-11-25 IST.",
       "requisitionId": "10594150",
+      "dsaPrep": "",
+      "corePrep": "",
+      "description": ""
+    },
+    {
+      "id": "JOB-090",
+      "company": "NiCE",
+      "title": "Software Engineer - Core Java, AI",
+      "location": "Pune, India",
+      "workMode": "Hybrid",
+      "experience": "2–5 years",
+      "dateFound": "2026-11-30",
+      "postedDate": "",
+      "vacancyStatus": "Active",
+      "priority": "Medium",
+      "fit": "Strong Java, Spring Boot, REST and SQL alignment; minimum two years and Pune hybrid are considerations.",
+      "skills": "Java, J2EE, Spring, Spring Boot, Hibernate, Tomcat, REST, SOAP, SQL, AI coding tools, AWS, Docker, Kubernetes",
+      "salary": "Not disclosed",
+      "url": "https://job-boards.greenhouse.io/nice/jobs/5044592101",
+      "notes": "Two office days per week; AI-assisted development is a core requirement.",
+      "lastChecked": "2026-11-30 IST",
+      "verification": "Official Greenhouse requisition shows application form and Submit application button.",
+      "requisitionId": "12059",
       "dsaPrep": "",
       "corePrep": "",
       "description": ""
