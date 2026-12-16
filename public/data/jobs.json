@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-16",
   "jobs": [
     {
       "id": "JOB-001",
@@ -33,15 +33,15 @@
       "experience": "1–3",
       "dateFound": "2026-10-30",
       "postedDate": "",
-      "vacancyStatus": "Recheck",
+      "vacancyStatus": "Active",
       "priority": "High",
       "fit": "Strong",
       "skills": "Java, Spring Boot, REST, CMS",
       "salary": "Est. ₹3–9 LPA annual pay",
       "url": "https://www.konrad.com/careers/job/java-developer_6084463003",
-      "notes": "Official Konrad page has application form",
-      "lastChecked": "2026-11-24 IST",
-      "verification": "2026-11-24 IST: Exact listing could not be verified; no closure inferred from access errors. Source: https://www.konrad.com/careers/job/java-developer_6084463003",
+      "notes": "Official form available; employer lists one work-from-home day per week.",
+      "lastChecked": "2026-12-16 IST",
+      "verification": "2026-12-16 IST: Exact employer listing and application form with résumé upload and Submit Application verified. Source: https://www.konrad.com/careers/job/java-developer_6084463003",
       "requisitionId": "6084463003",
       "dsaPrep": "Medium",
       "corePrep": "Intermediate",
