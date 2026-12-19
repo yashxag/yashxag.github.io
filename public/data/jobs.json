@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-19",
   "jobs": [
     {
       "id": "JOB-001",
@@ -2696,6 +2696,29 @@
       "verification": "2026-12-07 IST: Official ATS job detail and Apply button accessible. Source: https://job-boards.greenhouse.io/superapp/jobs/8859685002",
       "dsaPrep": "Medium–Hard",
       "corePrep": "Intermediate–Advanced"
+    },
+    {
+      "id": "JOB-095",
+      "company": "Whipl",
+      "title": "Java Developer",
+      "location": "India",
+      "experience": "1–3",
+      "skills": "Java, Spring Boot, REST APIs, Git, SQL, Hibernate/JPA, microservices",
+      "url": "https://workafy.com/job/java-developer-1408",
+      "requisitionId": "workafy-1408",
+      "notes": "Apply by January 16, 2027. Sign-in required; signed-in form unverified. Employer asks for code or a project walkthrough.",
+      "priority": "High",
+      "description": "Build the creator marketplace backend, including APIs, database queries, third-party integrations, testing and production fixes.",
+      "fit": "Strong",
+      "workMode": "Remote",
+      "salary": "Not disclosed",
+      "dateFound": "2026-12-19",
+      "postedDate": "2026-12-17",
+      "vacancyStatus": "Active",
+      "lastChecked": "2026-12-19 IST",
+      "verification": "2026-12-19 IST: Employer-owned Workafy listing shows Apply Now and a January 16, 2027 deadline. Application requires sign-in. Source: https://workafy.com/job/java-developer-1408",
+      "dsaPrep": "Medium",
+      "corePrep": "Intermediate"
     }
   ]
 }
